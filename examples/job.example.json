@@ -1,0 +1,91 @@
+{
+  "schema": "fastsim-configgen-job/0",
+  "inputs": {
+    "layout_config": "inputs/layout-config.json",
+    "results": "inputs/results.json",
+    "template": "runs/template.json",
+    "project": "runs/.fastsim/project.json"
+  },
+  "objects": [
+    {
+      "local_path": "inputs/layout-config.json",
+      "bucket": "replace-with-authoritative-bucket",
+      "key": "replace-with-authoritative-key/layout-config.json",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "version_id": "replace-with-object-version-id"
+    },
+    {
+      "local_path": "inputs/results.json",
+      "bucket": "replace-with-authoritative-bucket",
+      "key": "replace-with-authoritative-key/results.json",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "local_path": "runs/template.json",
+      "bucket": "replace-with-authoritative-bucket",
+      "key": "replace-with-authoritative-key/template.json",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "local_path": "runs/.fastsim/project.json",
+      "bucket": "replace-with-authoritative-bucket",
+      "key": "replace-with-authoritative-key/project.json",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "local_path": "runs/replace-with-registry-index.json",
+      "bucket": "replace-with-authoritative-bucket",
+      "key": "replace-with-authoritative-key/registry-index.json",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "local_path": "runs/components/replace-with-component-manifest.json",
+      "bucket": "replace-with-authoritative-bucket",
+      "key": "replace-with-authoritative-key/component-manifest.json",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "local_path": "runs/assets/replace-with-prepared-dependency.usda",
+      "bucket": "replace-with-authoritative-bucket",
+      "key": "replace-with-authoritative-key/prepared-dependency.usda",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  ],
+  "bindings": {
+    "expected_stages": ["replace-with-layout-stage-name"],
+    "conventions": {
+      "length_unit": "m",
+      "up_axis": "Z",
+      "pose_frame": "sim_world"
+    },
+    "entities": [
+      {
+        "object_id": "replace-with-layout-object-id",
+        "stage_name": "replace-with-layout-stage-name",
+        "group": "objects",
+        "entity": "replace-with-existing-run-entity-id"
+      }
+    ],
+    "robot_start": {
+      "stage_name": "initial",
+      "entity": "replace-with-existing-run-robot-id"
+    },
+    "pairs": [
+      {
+        "condition_name": "replace-with-paired-condition-name",
+        "stage_name": "replace-with-layout-stage-name",
+        "pair_index": 0,
+        "pick": {
+          "node": "replace-with-existing-pick-node",
+          "motion": "replace-with-existing-pick-motion",
+          "source_action_name": "replace-with-source-pick-action"
+        },
+        "place": {
+          "node": "replace-with-existing-place-node",
+          "motion": "replace-with-existing-place-motion",
+          "source_action_name": "replace-with-source-place-action"
+        }
+      }
+    ]
+  }
+}

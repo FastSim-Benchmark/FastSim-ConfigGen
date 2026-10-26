@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -euo pipefail
+configgen_root="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+exec conda run --no-capture-output -n isaac6 env \
+  PYTHONPATH="$configgen_root/src${PYTHONPATH:+:$PYTHONPATH}" \
+  python -m fastsim_configgen "$@"
