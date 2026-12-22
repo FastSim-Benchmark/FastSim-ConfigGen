@@ -81,3 +81,6 @@ conda run -n isaac6 python -m mypy
 测试使用 synthetic 输入和模拟 OSS 响应，不证明真实桶可访问或动态任务成功。本地 job、
 凭据、生成的 Run/报告、缓存和资产本体不得提交。生成结果为本地未发布产物，生成完成
 不代表已与 OSS 同步。
+
+
+Project code is licensed under the MIT License. Third party content and dependencies remain subject to their own licenses.

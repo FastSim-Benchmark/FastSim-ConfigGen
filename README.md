@@ -100,3 +100,6 @@ Tests use synthetic inputs and mock OSS responses. They do not establish real
 bucket access or dynamic task success. Keep local jobs, credentials, generated
 Runs/reports, caches, and asset payloads out of version control. Generated output
 is local and unpublished; creating it does not establish OSS synchronization.
+
+
+Project code is licensed under the MIT License. Third party content and dependencies remain subject to their own licenses.
